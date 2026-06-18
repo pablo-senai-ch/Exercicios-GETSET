@@ -1,0 +1,14 @@
+C:\Users\486568624\Documents\exercícios getset\bin\Debug\net8.0\exercícios getset.exe
+C:\Users\486568624\Documents\exercícios getset\bin\Debug\net8.0\exercícios getset.deps.json
+C:\Users\486568624\Documents\exercícios getset\bin\Debug\net8.0\exercícios getset.runtimeconfig.json
+C:\Users\486568624\Documents\exercícios getset\bin\Debug\net8.0\exercícios getset.dll
+C:\Users\486568624\Documents\exercícios getset\bin\Debug\net8.0\exercícios getset.pdb
+C:\Users\486568624\Documents\exercícios getset\obj\Debug\net8.0\exercícios getset.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\486568624\Documents\exercícios getset\obj\Debug\net8.0\exercícios getset.AssemblyInfoInputs.cache
+C:\Users\486568624\Documents\exercícios getset\obj\Debug\net8.0\exercícios getset.AssemblyInfo.cs
+C:\Users\486568624\Documents\exercícios getset\obj\Debug\net8.0\exercícios getset.csproj.CoreCompileInputs.cache
+C:\Users\486568624\Documents\exercícios getset\obj\Debug\net8.0\exercícios getset.dll
+C:\Users\486568624\Documents\exercícios getset\obj\Debug\net8.0\refint\exercícios getset.dll
+C:\Users\486568624\Documents\exercícios getset\obj\Debug\net8.0\exercícios getset.pdb
+C:\Users\486568624\Documents\exercícios getset\obj\Debug\net8.0\exercícios getset.genruntimeconfig.cache
+C:\Users\486568624\Documents\exercícios getset\obj\Debug\net8.0\ref\exercícios getset.dll
